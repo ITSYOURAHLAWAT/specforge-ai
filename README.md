@@ -4,6 +4,8 @@
 
 **AI-Native Multi-Agent Engineering Control Plane — Context Engineering, Parallel Orchestration & Deterministic Verification**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-specforge--ai--rose.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://specforge-ai-rose.vercel.app)
+
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript Strict](https://img.shields.io/badge/TypeScript-Strict%20(Zero%20any)-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Gemini 2.5](https://img.shields.io/badge/Gemini-2.5%20Flash%20%2F%20Pro-4285F4?style=flat-square&logo=google&logoColor=white)](https://ai.google.dev/)
@@ -12,9 +14,17 @@
 [![Terraform](https://img.shields.io/badge/Terraform-Vercel%20IaC-7B42BC?style=flat-square&logo=terraform&logoColor=white)](https://www.terraform.io/)
 [![Vitest CI](https://img.shields.io/badge/Vitest-CI%20Verified-6E9F18?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev/)
 
-[Architecture](#architecture) • [AI-Native Workflow](#why-specforge-ai) • [Capabilities](#core-capabilities) • [Quickstart](#1-minute-local-quickstart) • [DevOps & IaC](#devops--iac)
+[Live App](https://specforge-ai-rose.vercel.app) • [Preview](#control-plane-preview) • [Architecture](#architecture) • [AI-Native Workflow](#why-specforge-ai) • [Capabilities](#core-capabilities) • [Quickstart](#1-minute-local-quickstart) • [DevOps & IaC](#devops--iac)
 
 </div>
+
+---
+
+## Control-Plane Preview
+
+> **Production Deployment**: [https://specforge-ai-rose.vercel.app](https://specforge-ai-rose.vercel.app)
+
+![SpecForge AI Control Plane](./docs/screenshot.png)
 
 ---
 
