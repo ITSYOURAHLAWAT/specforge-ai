@@ -1,0 +1,16 @@
+You are working on SpecForge AI, a production-grade Next.js 15 (App Router, src/ directory) TypeScript application.
+
+Follow these strict engineering standards in every change:
+1. TypeScript Strictness:
+   - Zero `any` types anywhere in the codebase. Use `unknown` and narrow with type guards or Zod schemas.
+   - Validate every LLM response, API request/response payload, and environment configuration with strict `zod` schemas.
+2. Multi-Agent LLM Execution:
+   - Run all multi-agent LLM calls concurrently using `Promise.allSettled()`.
+   - Measure per-agent latency with `performance.now()`.
+   - Provide graceful fallback handling when an individual agent fails so the overall workflow remains resilient.
+3. Security & Secrets:
+   - Never hardcode secrets or credentials.
+   - Read `GEMINI_API_KEY` and `DATABASE_URL` strictly from environment variables with clear runtime validation.
+4. Testing:
+   - Write unit tests in `tests/` (using Vitest) for every core utility, helper, and Zod schema.
+   - Ensure `npm run typecheck`, `npm run lint`, and `npm test` pass with zero errors.
